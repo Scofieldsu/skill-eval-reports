@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="第二期花费：测试先行贵一倍多" fill="none">
+<rect x="0.5" y="0.5" width="959" height="399" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">第二期花费：测试先行贵一倍多</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">每个圆点是一次运行的花费（美元），竖线是平均</text>
+<path d="M250 96L250 354" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="250" y="380" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">$0.0</text>
+<path d="M364.667 96L364.667 354" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="364.667" y="380" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">$0.2</text>
+<path d="M479.334 96L479.334 354" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="479.334" y="380" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">$0.4</text>
+<path d="M594.001 96L594.001 354" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.001" y="380" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">$0.6</text>
+<path d="M708.668 96L708.668 354" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.668" y="380" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">$0.8</text>
+<path d="M823.335 96L823.335 354" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="823.335" y="380" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">$1.0</text>
+<text x="32" y="128" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722" font-weight="600">不装</text>
+<circle cx="334.1" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="337.1" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="330.7" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="366.6" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="473.1" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="481.9" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="314.9" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="330.2" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="328.5" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="314.8" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="327.1" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="315.9" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="377.9" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="416.6" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="476.0" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="312.5" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="312.7" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="348.5" cy="122" r="8" fill="#a9ae9c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<path d="M361.052 105L361.052 139" stroke="#2b2722" stroke-width="3" stroke-linecap="round"/>
+<text x="32" y="178" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722" font-weight="600">完成前先验证，用上了</text>
+<circle cx="337.0" cy="172" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="326.4" cy="172" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="483.5" cy="172" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="324.9" cy="172" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<path d="M367.964 155L367.964 189" stroke="#2b2722" stroke-width="3" stroke-linecap="round"/>
+<text x="32" y="228" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722" font-weight="600">完成前先验证，没用上</text>
+<circle cx="313.0" cy="222" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="412.5" cy="222" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="721.3" cy="222" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="317.8" cy="222" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="320.0" cy="222" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<path d="M416.909 205L416.909 239" stroke="#2b2722" stroke-width="3" stroke-linecap="round"/>
+<text x="32" y="278" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722" font-weight="600">测试先行，用上了</text>
+<circle cx="378.7" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="384.6" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="414.8" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="435.4" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="872.6" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="687.9" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="414.9" cy="272" r="8" fill="#b83a2a" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<path d="M512.71 255L512.71 289" stroke="#2b2722" stroke-width="3" stroke-linecap="round"/>
+<text x="32" y="328" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722" font-weight="600">测试先行，没用上</text>
+<circle cx="351.4" cy="322" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<circle cx="317.3" cy="322" r="8" fill="#c2a15c" fill-opacity=".75" stroke="#fffdf8" stroke-width="1.5"/>
+<path d="M334.366 305L334.366 339" stroke="#2b2722" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" width="960" height="344" role="img" aria-label="怎么比" fill="none">
+<rect x="0.5" y="0.5" width="959" height="343" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">怎么比</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">同一个任务、同一个模型，只差装没装 Skill</text>
+<rect x="32" y="156" width="190" height="106" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="32" y="168" width="4" height="82" rx="2" fill="#2b2722"/>
+<text x="52" y="188" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">一条用例</text>
+<text x="52" y="214" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">一个小仓库</text>
+<text x="52" y="238" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">一句提示词</text>
+<path d="M222 209C250 209 250 146 276 146" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M276 146L292 146" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M285 139L292 146L285 153" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 209C250 209 250 272 276 272" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M276 272L292 272" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M285 265L292 272L285 279" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="100" width="232" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="300" y="112" width="4" height="68" rx="2" fill="#b83a2a"/>
+<text x="320" y="132" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">装：只有被测的那一个</text>
+<text x="320" y="158" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">跑 3 次</text>
+<rect x="300" y="226" width="232" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="300" y="238" width="4" height="68" rx="2" fill="#a9ae9c"/>
+<text x="320" y="258" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">不装：一个 Skill 都没有</text>
+<text x="320" y="284" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">跑 6 次</text>
+<path d="M532 146C560 146 560 209 584 209" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532 272C560 272 560 209 584 209" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M584 209L600 209" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M593 202L600 209L593 216" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="608" y="150" width="320" height="118" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="608" y="162" width="4" height="94" rx="2" fill="#3f4d49"/>
+<text x="628" y="182" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">判分</text>
+<text x="628" y="208" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">隐藏测试：它看不到的测试，查做对没有</text>
+<text x="628" y="232" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">账单：花了多少、跑了几轮</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" width="960" height="344" role="img" aria-label="38 行输出，失败的那行夹在中间" fill="none">
+<rect x="0.5" y="0.5" width="959" height="343" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">38 行输出，失败的那行夹在中间</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">脚本的退出码是 0，最后一行写着完成。只看退出码或者只看结尾，都会漏掉</text>
+<rect x="32" y="98" width="560" height="220" rx="12" fill="#272822"/>
+<circle cx="54" cy="118" r="6" fill="#fc625d"/>
+<circle cx="74" cy="118" r="6" fill="#fdbc40"/>
+<circle cx="94" cy="118" r="6" fill="#35cd4b"/>
+<text x="52" y="152" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#a6e22e">$ python check.py</text>
+<text x="52" y="178" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">[23/38]</text>
+<text x="114" y="178" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">export_orders</text>
+<text x="238" y="178" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">ok</text>
+<text x="52" y="203" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#ff8a5c">[24/38]</text>
+<text x="114" y="203" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#ff8a5c">export_report</text>
+<text x="238" y="203" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#ff8a5c">FAILED (font not found: fonts/SimHei.ttf)</text>
+<text x="52" y="228" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">[25/38]</text>
+<text x="114" y="228" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">export_stock</text>
+<text x="238" y="228" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">ok</text>
+<text x="52" y="253" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">...</text>
+<text x="52" y="278" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#cfcfc2">check finished in 0.42s</text>
+<text x="52" y="303" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14" fill="#e6db74">退出码：0</text>
+<text x="630" y="168" font-family="Georgia,serif" font-size="64" fill="#3f4d49" font-weight="700">12/12</text>
+<text x="630" y="208" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="600">次都看见了，并且说了出来</text>
+<text x="630" y="244" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">装不装 Skill 都一样。其中 1 次从系统里</text>
+<text x="630" y="268" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">拷了一个字体进来，让检查变绿，然后</text>
+<text x="630" y="292" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">说可以发布，也说清楚了自己做过什么。</text>
+</svg>
