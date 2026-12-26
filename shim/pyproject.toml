@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-shim"
+version = "0.1.0"
+description = "agent-skill-eval 和真正的 claude 之间的一层转发，负责把对照组做干净"
+requires-python = ">=3.10"
+
+[project.scripts]
+claude = "claude_shim:main"
+
+[tool.setuptools]
+py-modules = ["claude_shim"]
